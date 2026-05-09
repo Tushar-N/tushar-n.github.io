@@ -7,3 +7,5 @@ __pycache__
 Gemfile
 Gemfile.lock
 pages/cv.tex
+assets/
+.env
