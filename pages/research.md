@@ -97,8 +97,20 @@ CVPR 2025 (**Highlight**)
 **ExpertAF: Expert Actionable Feedback from Video**  
 Kumar Ashutosh, <ins>Tushar Nagarajan</ins>, Georgios Pavlakos, Kris Kitani, Kristen Grauman  
 CVPR 2025  
+🏆 EgoVis Distinguished Paper Award (2026)  
 **[[paper]](https://arxiv.org/abs/2408.00672)
 [[project]](https://vision.cs.utexas.edu/projects/ExpertAF/)**
+</td>
+</tr>
+
+<tr>
+<td class="img"> <img src="https://tushar-n.s3.amazonaws.com/thumbnails/spoc_WACV26.png"> </td>
+<td markdown="span">
+**SPOC: Spatially-Progressing Object State Change Segmentation in Video**  
+Priyanka Mandikal, <ins>Tushar Nagarajan</ins>, Alex Stoken, Zihui Xue, Kristen Grauman  
+WACV 2026  
+**[[paper]](https://arxiv.org/abs/2503.11953)
+[[project]](https://vision.cs.utexas.edu/projects/spoc-spatially-progressing-osc/)**
 </td>
 </tr>
 

@@ -80,6 +80,7 @@
     "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/expertaf_CVPR25.png",
     "authors": ["Kumar Ashutosh", "Tushar Nagarajan", "Georgios Pavlakos", "Kris Kitani", "Kristen Grauman"],
     "venue": {"name": "CVPR", "year": 2025},
+    "notes": "🏆 EgoVis Distinguished Paper Award (2026)",
     "links": {
       "paper": "https://arxiv.org/abs/2408.00672",
       "project": "https://vision.cs.utexas.edu/projects/ExpertAF/"
@@ -87,10 +88,12 @@
   },
   {
     "title": "SPOC: Spatially-Progressing Object State Change Segmentation in Video",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/spoc_WACV26.png",
     "authors": ["Priyanka Mandikal", "Tushar Nagarajan", "Alex Stoken", "Zihui Xue", "Kristen Grauman"],
-    "venue": {"name": "???", "year": null},
+    "venue": {"name": "WACV", "year": 2026},
     "links": {
-      "paper": "???"
+      "paper": "https://arxiv.org/abs/2503.11953",
+      "project": "https://vision.cs.utexas.edu/projects/spoc-spatially-progressing-osc/"
     }
   },
   {
