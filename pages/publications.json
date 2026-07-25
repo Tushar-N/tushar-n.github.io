@@ -1,16 +1,23 @@
 [
   {
-    "title": "Latent Action Robot Foundation World Models for Cross-Embodiment Adaptation",
-    "thumbnail": "???",
-    "authors": ["Huang Huang", "Sriram Yenamandra", "Arjun Majumdar", "Elie Aljalbout", "Tushar Nagarajan", "Tsung-Yen Yang", "Akshara Rai", "Michael Rabbat", "Li Fei-Fei", "Jiajun Wu", "Tingfan Wu", "Franziska Meier"],
-    "venue": {"name": "???", "year": null},
+    "title": "Learning Latent Action World Models In The Wild",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/lawm_ICML26.png",
+    "authors": ["Quentin Garrido", "Tushar Nagarajan", "Basile Terver", "Nicolas Ballas", "Yann LeCun", "Michael Rabbat"],
+    "venue": {"name": "ICML", "year": 2026},
     "links": {
-      "paper": "???",
+      "paper": "https://arxiv.org/abs/2601.05230"
     }
   },
   {
+    "title": "Cross-Embodiment Robot Foundation World Models with Latent Actions",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/lacwm_ICML26.png",
+    "authors": ["Huang Huang", "Sriram Yenamandra", "Arjun Majumdar", "Elie Aljalbout", "Tushar Nagarajan", "Tsung-Yen Yang", "Akshara Rai", "Michael Rabbat", "Li Fei-Fei", "Jiajun Wu", "Tingfan Wu", "Franziska Meier"],
+    "venue": {"name": "ICML", "year": 2026},
+    "links": {}
+  },
+  {
     "title": "PerceptionLM: Open-Access Data and Models for Detailed Visual Understanding",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/plm.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/plm_NeurIPS25.png",
     "authors": ["Jang Hyun Cho*", "Andrea Madotto*", "Effrosyni Mavroudi*", "Triantafyllos Afouras*", "Tushar Nagarajan*", "Muhammad Maaz*", "Yale Song*", "Tengyu Ma*", "Shuming Hu*"],
     "extra_authors": ["Suyog Jain", "Miguel Martin", "Huiyu Wang", "Hanoona Rasheed", "Peize Sun", "Po-Yao Huang", "Daniel Bolya", "Nikhila Ravi", "Shashank Jain", "Tammy Stark", "Shane Moon", "Babak Damavandi", "Vivian Lee", "Andrew Westbury", "Salman Khan", "Philipp Krähenbühl", "Piotr Dollár", "Lorenzo Torresani", "Kristen Grauman", "Christoph Feichtenhofer"],
     "venue": {"name": "NeurIPS", "year": 2025, "remark": "(**Spotlight**)"},
@@ -21,7 +28,7 @@
   },
   {
     "title": "Switch-a-View: Few-Shot View Selection Learned from Edited Videos",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/switch_a_view.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/switch_a_view_ICCV25.png",
     "authors": ["Sagnik Majumder", "Tushar Nagarajan", "Ziad Al-Halah", "Kristen Grauman"],
     "venue": {"name": "ICCV", "year": 2025},
     "links": {
@@ -31,7 +38,7 @@
   },
   {
     "title": "EgoAdapt: A Joint Distillation and Policy Learning Framework for Efficient Multisensory Egocentric Perception",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egoadapt.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egoadapt_ICCV25.png",
     "authors": ["Sanjoy Chowdhury", "Subrata Biswas", "Sayan Nag", "Tushar Nagarajan", "Calvin Murdock", "Ishwarya Ananthabhotla", "Yijun Qian", "Vamsi Krishna Ithapu", "Dinesh Manocha", "Ruohan Gao"],
     "venue": {"name": "ICCV", "year": 2025},
     "links": {
@@ -40,7 +47,7 @@
   },
   {
     "title": "VITED: Video Temporal Evidence Distillation",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/vited.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/vited_CVPR25.png",
     "authors": ["Yujie Lu", "Yale Song", "Lorenzo Torresani", "William Wang", "Tushar Nagarajan"],
     "venue": {"name": "CVPR", "year": 2025},
     "links": {
@@ -49,7 +56,7 @@
   },
   {
     "title": "BIMBA: Selective-Scan Compression for Long-Range Video Question Answering",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/bimba.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/bimba_CVPR25.png",
     "authors": ["Md Mohaiminul Islam", "Tushar Nagarajan", "Huiyu Wang", "Gedas Bertasius", "Lorenzo Torresani"],
     "venue": {"name": "CVPR", "year": 2025},
     "notes": "🏆 1st place: EgoSchema Challenge (CVPR 2025)",
@@ -60,7 +67,7 @@
   },
   {
     "title": "Which Viewpoint Shows it Best? Language for Weakly Supervising View Selection in Multi-view Instructional Videos",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/viewpoint_weaksup.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/viewpoint_weaksup_CVPR25.png",
     "authors": ["Sagnik Majumder", "Tushar Nagarajan", "Ziad Al-Halah", "Reina Pradhan", "Kristen Grauman"],
     "venue": {"name": "CVPR", "year": 2025, "remark": "(**Highlight**)"},
     "links": {
@@ -70,9 +77,10 @@
   },
   {
     "title": "ExpertAF: Expert Actionable Feedback from Video",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/expertaf.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/expertaf_CVPR25.png",
     "authors": ["Kumar Ashutosh", "Tushar Nagarajan", "Georgios Pavlakos", "Kris Kitani", "Kristen Grauman"],
     "venue": {"name": "CVPR", "year": 2025},
+    "notes": "🏆 EgoVis Distinguished Paper Award (2026)",
     "links": {
       "paper": "https://arxiv.org/abs/2408.00672",
       "project": "https://vision.cs.utexas.edu/projects/ExpertAF/"
@@ -80,10 +88,12 @@
   },
   {
     "title": "SPOC: Spatially-Progressing Object State Change Segmentation in Video",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/spoc_WACV26.png",
     "authors": ["Priyanka Mandikal", "Tushar Nagarajan", "Alex Stoken", "Zihui Xue", "Kristen Grauman"],
-    "venue": {"name": "???", "year": null},
+    "venue": {"name": "WACV", "year": 2026},
     "links": {
-      "paper": "???"
+      "paper": "https://arxiv.org/abs/2503.11953",
+      "project": "https://vision.cs.utexas.edu/projects/spoc-spatially-progressing-osc/"
     }
   },
   {
@@ -96,7 +106,7 @@
   },
   {
     "title": "VEDIT: Latent Prediction Architecture For Procedural Video Representation Learning",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/vedit.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/vedit_ICLR25.png",
     "authors": ["Han Lin", "Tushar Nagarajan", "Nicolas Ballas", "Mido Assran", "Mojtaba Komeili", "Mohit Bansal", "Koustuv Sinha"],
     "venue": {"name": "ICLR", "year": 2025},
     "links": {
@@ -113,7 +123,7 @@
   },
   {
     "title": "User-in-the-loop Evaluation of Multimodal LLMs for Activity Assistance",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/uitl_mm_llm.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/uitl_mm_llm_WACV25.png",
     "authors": ["Mrinal Verghese", "Brian Chen", "Hamid Eghbalzadeh", "Tushar Nagarajan", "Ruta Desai"],
     "venue": {"name": "WACV", "year": 2025, "remark": "(**Oral**)"},
     "links": {
@@ -122,7 +132,7 @@
   },
   {
     "title": "AnyMAL: An Efficient and Scalable Any-Modality Augmented Language Model",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/anymal.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/anymal_EMNLP24.png",
     "authors": ["Seungwhan Moon*", "Andrea Madotto*", "Zhaojiang Lin*", "Tushar Nagarajan*", "Matt Smith", "Shashank Jain", "Chun-Fu Yeh", "Prakash Murugesan", "Peyman Heidari", "Yue Liu", "Kavya Srinet", "Babak Damavandi", "Anuj Kumar"],
     "venue": {"name": "EMNLP", "year": 2024, "remark": "(Industry Track) (* equal contribution)"},
     "links": {
@@ -131,7 +141,7 @@
   },
   {
     "title": "AMEGO: Active Memory from long EGOcentric videos",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/amego.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/amego_ECCV24.png",
     "authors": ["Gabriele Goletto", "Tushar Nagarajan", "Giuseppe Averta", "Dima Damen"],
     "venue": {"name": "ECCV", "year": 2024},
     "links": {
@@ -141,7 +151,7 @@
   },
   {
     "title": "Propose, Assess, Search: Harnessing LLMs for Goal-Oriented Planning in Instructional Videos",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/vidassist.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/vidassist_ECCV24.png",
     "authors": ["Md Mohaiminul Islam", "Tushar Nagarajan", "Huiyu Wang", "Fu-Jen Chu", "Kris Kitani", "Gedas Bertasius", "Xitong Yang"],
     "venue": {"name": "ECCV", "year": 2024, "remark": "(**Oral**)"},
     "links": {
@@ -151,7 +161,7 @@
   },
   {
     "title": "Step Differences in Instructional Video",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/stepdiff.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/stepdiff_CVPR24.png",
     "authors": ["Tushar Nagarajan", "Lorenzo Torresani"],
     "venue": {"name": "CVPR", "year": 2024},
     "links": {
@@ -161,7 +171,7 @@
   },
   {
     "title": "Detours for Navigating Instructional Videos",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/video_detours.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/video_detours_CVPR24.png",
     "authors": ["Kumar Ashutosh", "Zihui Xue", "Tushar Nagarajan", "Kristen Grauman"],
     "venue": {"name": "CVPR", "year": 2024, "remark": "(**Highlight**)"},
     "links": {
@@ -171,7 +181,7 @@
   },
   {
     "title": "Video ReCap: Recursive Captioning of Hour-Long Videos",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/video_recap.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/video_recap_CVPR24.png",
     "authors": ["Md Mohaiminul Islam", "Ngan Ho", "Xitong Yang", "Tushar Nagarajan", "Lorenzo Torresani", "Gedas Bertasius"],
     "notes": "🏆 EgoVis Distinguished Paper Award (2025)",
     "venue": {"name": "CVPR", "year": 2024},
@@ -182,7 +192,7 @@
   },
   {
     "title": "Ego-Exo4D: Understanding Skilled Human Activity from First-and Third-Person Perspectives",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egoexo4d.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egoexo4d_CVPR24.png",
     "authors": ["Kristen Grauman", "Andrew Westbury", "Lorenzo Torresani", "Kris Kitani", "Jitendra Malik", "Tushar Nagarajan*"],
     "extra_authors": ["Triantafyllos Afouras*", "Kumar Ashutosh*", "Vijay Baiyya*", "Siddhant Bansal*", "Bikram Boote*", "Eugene Byrne*", "Zach Chavis*", "Joya Chen*", "Feng Cheng*", "Fu-Jen Chu*", "Sean Crane*", "Avijit Dasgupta*", "Jing Dong*", "Maria Escobar*", "Cristhian Forigua*", "Abrham Gebreselasie*", "Sanjay Haresh*", "Jing Huang*", "Md Mohaiminul Islam*", "Suyog Jain*", "Rawal Khirodkar*", "Devansh Kukreja*", "Kevin J Liang*", "Jia-Wei Liu*", "Sagnik Majumder*", "Yongsen Mao*", "Miguel Martin*", "Effrosyni Mavroudi*", "Francesco Ragusa*", "Santhosh Kumar Ramakrishnan*", "Luigi Seminara*", "Arjun Somayazulu*", "Yale Song*", "Shan Su*", "Zihui Xue*", "Edward Zhang*", "Jinxu Zhang", "Angela Castillo", "Changan Chen", "Xinzhu Fu", "Ryosuke Furuta", "Cristina Gonzalez", "Prince Gupta", "Jiabo Hu", "Yifei Huang", "Yiming Huang", "Weslie Khoo", "Anush Kumar", "Robert Kuo", "Sach Lakhavani", "Miao Liu", "Mi Luo", "Zhengyi Luo", "Brighid Meredith", "Austin Miller", "Oluwatumininu Oguntola", "Xiaqing Pan", "Penny Peng", "Shraman Pramanick", "Merey Ramazanova", "Fiona Ryan", "Wei Shan", "Kiran Somasundaram", "Chenan Song", "Audrey Southerland", "Masatoshi Tateno", "Huiyu Wang", "Yuchen Wang", "Takuma Yagi", "Mingfei Yan", "Xitong Yang", "Zecheng Yu", "Shengxin Cindy Zha", "Chen Zhao", "Ziwei Zhao", "Zhifan Zhu", "Jeff Zhuo", "Pablo Arbelaez", "Gedas Bertasius", "David Crandall", "Dima Damen", "Jakob Engel", "Giovanni Maria Farinella", "Antonino Furnari", "Bernard Ghanem", "Judy Hoffman", "C. V. Jawahar", "Richard Newcombe", "Hyun Soo Park", "James M. Rehg", "Yoichi Sato", "Manolis Savva", "Jianbo Shi", "Mike Zheng Shou", "Michael Wray"],
     "venue": {"name": "CVPR", "year": 2024, "remark": "(**Oral**)"},
@@ -193,7 +203,7 @@
   },
   {
     "title": "HT-Step: Aligning Instructional Articles with How-To Videos",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/htstep.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/htstep_NeurIPS23.png",
     "authors": ["Triantafyllos Afouras", "Effrosyni Mavroudi", "Tushar Nagarajan", "Huiyu Wang", "Lorenzo Torresani"],
     "venue": {"name": "NeurIPS", "year": 2023},
     "links": {
@@ -203,7 +213,7 @@
   },
   {
     "title": "Ego4D Goal-Step: Toward Hierarchical Understanding of Procedural Activities",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/goalstep.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/goalstep_NeurIPS23.png",
     "authors": ["Yale Song", "Eugene Byrne", "Tushar Nagarajan", "Huiyu Wang", "Miguel Martin", "Lorenzo Torresani"],
     "venue": {"name": "NeurIPS", "year": 2023},
     "notes": "🏆 EgoVis Distinguished Paper Award (2025)",
@@ -214,7 +224,7 @@
   },
   {
     "title": "EgoDistill: Egocentric Head Motion Distillation for Efficient Video Understanding",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egodistill.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egodistill_NeurIPS23.png",
     "authors": ["Shuhan Tan", "Tushar Nagarajan", "Kristen Grauman"],
     "venue": {"name": "NeurIPS", "year": 2023},
     "links": {
@@ -224,7 +234,7 @@
   },
   {
     "title": "EgoEnv: Human-centric environment representations from egocentric video",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egoenv.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egoenv_NeurIPS23.png",
     "authors": ["Tushar Nagarajan", "Santhosh K. Ramakrishnan", "Ruta Desai", "James Hillis", "Kristen Grauman"],
     "venue": {"name": "NeurIPS", "year": 2023, "remark": "(**Oral**)"},
     "links": {
@@ -235,7 +245,7 @@
   },
   {
     "title": "Ego4d: Around the world in 3,000 hours of egocentric video",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/ego4d.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/ego4d_CVPR22.png",
     "authors": ["Kristen Grauman", "Andrew Westbury", "Tushar Nagarajan*"],
     "extra_authors": ["Eugene Byrne*", "Zachary Chavis*", "Antonino Furnari*", "Rohit Girdhar*", "Jackson Hamburger*", "Hao Jiang*", "Miao Liu*", "Xingyu Liu*", "Miguel Martin*", "Ilija Radosavovic*", "Santhosh Kumar Ramakrishnan*", "Fiona Ryan*", "Jayant Sharma*", "Michael Wray*", "Mengmeng Xu*", "Eric Zhongcong Xu*", "Chen Zhao*", "Siddhant Bansal", "Dhruv Batra", "Vincent Cartillier", "Sean Crane", "Tien Do", "Morrie Doulaty", "Akshay Erapalli", "Christoph Feichtenhofer", "Adriano Fragomeni", "Qichen Fu", "Abrham Gebreselasie", "Cristina Gonzalez", "James Hillis", "Xuhua Huang", "Yifei Huang", "Wenqi Jia", "Weslie Khoo", "Jachym Kolar", "Satwik Kottur", "Anurag Kumar", "Federico Landini", "Chao Li", "Yanghao Li", "Zhenqiang Li", "Karttikeya Mangalam", "Raghava Modhugu", "Jonathan Munro", "Tullie Murrell", "Takumi Nishiyasu", "Will Price", "Paola Ruiz Puentes", "Merey Ramazanova", "Leda Sari", "Kiran Somasundaram", "Audrey Southerland", "Yusuke Sugano", "Ruijie Tao", "Minh Vo", "Yuchen Wang", "Xindi Wu", "Takuma Yagi", "Ziwei Zhao", "Yunyi Zhu", "Pablo Arbelaez", "David Crandall", "Dima Damen", "Giovanni Maria Farinella", "Christian Fuegen", "Bernard Ghanem", "Vamsi Krishna Ithapu", "C. V. Jawahar", "Hanbyul Joo", "Kris Kitani", "Haizhou Li", "Richard Newcombe", "Aude Oliva", "Hyun Soo Park", "James M. Rehg", "Yoichi Sato", "Jianbo Shi", "Mike Zheng Shou", "Antonio Torralba", "Lorenzo Torresani", "Mingfei Yan", "Jitendra Malik"],
     "venue": {"name": "CVPR", "year": 2022, "remark": "(**Oral**)"},
@@ -247,7 +257,7 @@
   },
   {
     "title": "Environment Predictive Coding for Visual Navigation",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/epc.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/epc_ICLR22.png",
     "authors": ["Santhosh K. Ramakrishnan", "Tushar Nagarajan", "Ziad Al-Halah", "Kristen Grauman"],
     "venue": {"name": "ICLR", "year": 2022},
     "links": {
@@ -258,7 +268,7 @@
   },
   {
     "title": "Shaping embodied agent behavior with activity-context priors from egocentric video",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/activitycontext.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/activitycontext_NeurIPS21.png",
     "authors": ["Tushar Nagarajan", "Kristen Grauman"],
     "venue": {"name": "NeurIPS", "year": 2021, "remark": "(**Spotlight**)"},
     "links": {
@@ -269,7 +279,7 @@
   },
   {
     "title": "Ego-Exo: Transferring Visual Representations from Third-person to First-person Videos",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egoexo.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egoexo_CVPR21.png",
     "authors": ["Yanghao Li", "Tushar Nagarajan", "Bo Xiong", "Kristen Grauman"],
     "venue": {"name": "CVPR", "year": 2021},
     "links": {
@@ -279,7 +289,7 @@
   },
   {
     "title": "Differentiable Causal Discovery Under Unmeasured Confounding",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/diffcausal.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/diffcausal_AISTATS21.png",
     "authors": ["Rohit Bhattacharya", "Tushar Nagarajan", "Daniel Malinsky", "Ilya Shpitser"],
     "venue": {"name": "AISTATS", "year": 2021},
     "links": {
@@ -289,7 +299,7 @@
   },
   {
     "title": "Learning Affordance Landscapes for Interaction Exploration in 3D Environments",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/intexp.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/intexp_NeurIPS20.png",
     "authors": ["Tushar Nagarajan", "Kristen Grauman"],
     "venue": {"name": "NeurIPS", "year": 2020, "remark": "(**Spotlight**)"},
     "links": {
@@ -301,7 +311,7 @@
   },
   {
     "title": "Ego-Topo: Environment Affordances from Egocentric Video",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egotopo.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/egotopo_CVPR20.png",
     "authors": ["Tushar Nagarajan", "Yanghao Li", "Christoph Feichtenhofer", "Kristen Grauman"],
     "venue": {"name": "CVPR", "year": 2020, "remark": "(**Oral**)"},
     "links": {
@@ -313,7 +323,7 @@
   },
   {
     "title": "Grounded Human-Object Interaction Hotspots from Video",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/hotspots.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/hotspots_ICCV19.png",
     "authors": ["Tushar Nagarajan", "Christoph Feichtenhofer", "Kristen Grauman"],
     "venue": {"name": "ICCV", "year": 2019},
     "links": {
@@ -324,7 +334,7 @@
   },
   {
     "title": "Attributes as Operators: Factorizing Unseen Attribute-Object Compositions",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/attrop.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/attrop_ECCV18.png",
     "authors": ["Tushar Nagarajan", "Kristen Grauman"],
     "venue": {"name": "ECCV", "year": 2018},
     "links": {
@@ -334,17 +344,18 @@
   },
   {
     "title": "BlockDrop: Dynamic Inference Paths in Residual Networks",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/blockdrop.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/blockdrop_CVPR18.png",
     "authors": ["Zuxuan Wu*", "Tushar Nagarajan*", "Abhishek Kumar", "Steven Rennie", "Larry S. Davis", "Kristen Grauman", "Rogerio Feris"],
     "venue": {"name": "CVPR", "year": 2018, "remark": "(**Spotlight**) (* equal contribution)"},
     "links": {
       "paper": "https://arxiv.org/abs/1711.08393",
-      "code": "https://github.com/Tushar-N/blockdrop", "talk": "https://www.youtube.com/embed/sIkUzmgUaxc?start=2931&end=3172"
+      "code": "https://github.com/Tushar-N/blockdrop",
+      "talk": "https://www.youtube.com/embed/sIkUzmgUaxc?start=2931&end=3172"
     }
   },
   {
     "title": "CANDiS: Coupled & Attention-Driven Neural Distant Supervision",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/candis.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/candis_ACL17.png",
     "authors": ["Tushar Nagarajan", "Sharmistha Jat", "Partha Talukdar"],
     "venue": {"name": "ACL", "year": 2017, "remark": "(Workshop)"},
     "links": {
@@ -353,7 +364,7 @@
   },
   {
     "title": "Computational antimicrobial peptide design and evaluation against multidrug-resistant clinical isolates of bacteria",
-    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/amplm.png",
+    "thumbnail": "https://tushar-n.s3.amazonaws.com/thumbnails/amplm_JBC18.png",
     "authors": ["Deepesh Nagarajan", "Tushar Nagarajan", "Natasha Roy", "Omkar Kulkarni", "Sathyabaarathi Ravichandran", "Madhulika Mishra", "Dipshikha Chakravortty", "Nagasuma Chandra"],
     "venue": {"name": "JBC", "year": 2018},
     "links": {
